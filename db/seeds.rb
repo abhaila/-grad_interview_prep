@@ -16,10 +16,8 @@ Course.destroy_all
 
 puts "Creating users...."
 
-areeb = User.create!(email: "areeb@grad.com", password: "secret")
-jonny = User.create!(email: "jonny@grad.com", password: "secret")
-
-puts "Creating courses..."
+areeb = User.create!(email: "areeb@grad.com", password: "secret", admin: True)
+jonny = User.create!(email: "jonny@grad.com", password: "secret", admin: False)
 
 puts "Done! #{User.count} users created."
 puts "Done! #{Course.count} courses created."
